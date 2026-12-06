@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jai Ragul</h1>
-<h3 align="center">Web Developer | MERN Stack Developer | Software Tester</h3>
+<h3 align="center"> Web Developer | AI/ML Engineer</h3>
 
 <p align="center">
   <a href="https://github.com/JaiRagulD">
@@ -11,13 +11,13 @@
 
 ## 🚀 About Me
 
-💻 Passionate Web Developer and Software Tester
+💻 Passionate Web Developer and AI/ML Engineer 
 
 🎓 B.E Computer Science Engineering @ NSCET, Theni
 
-📈 Current CGPA: **8.1**
+📈 Current CGPA: **8.0**
 
-🌱 Currently learning **Advanced MERN Stack & Software Testing**
+🌱 Currently learning **Advanced MERN Stack & Machine Learning**
 
 🔍 Interested in **Full Stack Development, Testing, and Software Quality Assurance**
 
@@ -36,29 +36,35 @@
 
 ## 📌 Featured Projects
 
+### 🛡️ Network Intrusion Detection System (NIDS)
+- Machine Learning-Based Intrusion Detection
+- Network Traffic Analysis
+- Cyberattack Classification
+- Ensemble Learning & Threat Detection
+
 ### 👩‍💼 Women Self Help Group (SHG)
 - MERN Stack Application
 - Group Management System
 - Member Collaboration Features
 - Secure Authentication
 
-### ⚽ Turf Booking Platform
-- Real-Time Slot Booking
-- Sports Ground Management
-- Reservation System
-- User Dashboard
+### 💼 CareerOS AI
+- AI-Powered Career Guidance
+- Intelligent Resume Analysis
+- Personalized Career Recommendations
+- Job Readiness & Skill Gap Assessment
 
-### 🎬 Movie Ticket Booking
-- Seat Selection System
-- Real-Time Availability
-- Responsive UI
-- Booking Management
+### 🧮 MathQuest AI
+- Gamified Math Learning Platform
+- AI-Powered Interactive Math Tutor
+- Grade 5 & 6 Mathematics Curriculum
+- XP-Based Rewards & Achievement System
 
-### 📚 Library Book Management
-- Full CRUD Operations
-- Book Tracking
-- Issue & Return Management
-- MongoDB Integration
+### 📄 DocuMind AI
+- AI-Powered Document Intelligence
+- Automated Document Processing & Analysis
+- Intelligent Information Extraction
+- Context-Aware Question Answering
 
 ---
 
@@ -70,11 +76,9 @@
 
 ✔ REST API Development
 
-✔ Manual Software Testing
+✔ Manual Software Testing (Beginner)
 
 ✔ Test Case Design
-
-✔ Bug Reporting
 
 ✔ Cross Browser Testing
 
@@ -86,7 +90,9 @@
 
 - Advanced React Patterns
 - Node.js Best Practices
-- API Testing with Postman
+- API Testing 
+- Machine learning concepts
+- Advanced MERN
 - Software Testing Methodologies
 - System Design Fundamentals
 
